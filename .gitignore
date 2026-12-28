@@ -1,0 +1,33 @@
+# Vivado / Vitis local workspace & heavy build artifacts
+arty35_soc/
+DMAcopy/
+vitis_ws/
+sim_work/
+.Xil/
+*.jou
+*.log
+*.str
+*.pb
+*.wdb
+
+# Packaged archives, report & draft notes
+latex_report/
+*.zip
+BAO_CAO_DMACOPY_IP.md
+
+# LaTeX temp files
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.lof
+*.lot
+*.out
+*.synctex.gz
+*.toc
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
